@@ -6,7 +6,7 @@ import engine as e
 
 st.set_page_config(page_title='MacroLens | Financial Intelligence', layout='wide', page_icon='📈')
 st.markdown('''<style>
-.block-container {max-width:1280px;padding-top:2rem;}
+.block-container {max-width:1280px;padding-top:5rem !important;}
 .hero {background:linear-gradient(120deg,#203027,#151c18);border:1px solid #344139;border-radius:18px;padding:32px;margin-bottom:20px;}
 .hero h1 {font-size:clamp(28px,4vw,48px);letter-spacing:-1.5px;margin:8px 0;color:#f4f4ef;}
 .hero p {color:#a4c5a5;}.eyebrow {color:#d4b477;font-size:12px;letter-spacing:2px;}
