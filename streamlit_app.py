@@ -5,15 +5,117 @@ from PIL import Image
 import engine as e
 
 st.set_page_config(page_title='MacroLens | Financial Intelligence', layout='wide', page_icon='📈')
-st.markdown('''<style>
-.block-container {max-width:1280px;padding-top:5rem !important;}
-.hero {background:linear-gradient(120deg,#203027,#151c18);border:1px solid #344139;border-radius:18px;padding:32px;margin-bottom:20px;}
-.hero h1 {font-size:clamp(28px,4vw,48px);letter-spacing:-1.5px;margin:8px 0;color:#f4f4ef;}
-.hero p {color:#a4c5a5;}.eyebrow {color:#d4b477;font-size:12px;letter-spacing:2px;}
-[data-testid="stMetric"] {background:#19231d;border:1px solid #344139;border-radius:12px;padding:16px;}
-</style>''', unsafe_allow_html=True)
-st.markdown('**MacroLens.**  ·  FINANCIAL INTELLIGENCE / V2.0')
-st.markdown('<div class="hero"><span class="eyebrow">CANADIAN MARKET INTELLIGENCE</span><h1>See beyond the numbers.</h1><p>Understand markets through data, language and intelligent analytics.</p></div>', unsafe_allow_html=True)
+st.markdown("""
+<style>
+.block-container {
+    max-width:1280px;
+    padding-top:5rem !important;
+}
+.hero {
+    background:linear-gradient(120deg,#20372b,#151c18);
+    border:1px solid #344139;
+    border-radius:22px;
+    padding:36px;
+    margin-bottom:20px;
+    display:flex;
+    align-items:center;
+    gap:24px;
+    flex-wrap:wrap;
+}
+.hero h1 {
+    font-size:clamp(32px,4vw,54px);
+    color:#f4f4ef;
+    letter-spacing:-2px;
+}
+.hero p {
+    color:#a4c5a5;
+}
+.eyebrow {
+    color:#d4b477;
+    font-size:12px;
+    letter-spacing:2px;
+}
+.ml-brand {
+    font-size:24px;
+    font-weight:800;
+    color:#a4c5a5;
+    margin-bottom:20px;
+}
+.ml-features {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:14px;
+    margin-bottom:24px;
+}
+.ml-card {
+    background:#19231d;
+    border:1px solid #344139;
+    border-radius:14px;
+    padding:20px;
+    transition:all .2s;
+}
+.ml-card:hover {
+    transform:translateY(-4px);
+    border-color:#a4c5a5;
+}
+.ml-card h4 {
+    color:#d4b477;
+}
+.ml-card p {
+    color:#a4c5a5;
+    font-size:14px;
+}
+[data-testid="stMetric"] {
+    background:#19231d;
+    border:1px solid #344139;
+    border-radius:12px;
+    padding:16px;
+}
+</style>
+""", unsafe_allow_html=True)
+
+st.markdown("""
+<div class="ml-brand">
+    ◈ MacroLens. / V2.0
+</div>
+<div class="hero">
+<div style="flex:1;min-width:240px">
+<span class="eyebrow">CANADIAN MARKET INTELLIGENCE</span>
+<h1>See beyond the numbers.</h1>
+<p>Understand markets through data, language and intelligent analytics.</p>
+</div>
+<div style="flex:1;min-width:240px">
+<svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#344139">
+<path d="M0 50 H400 M0 100 H400 M0 150 H400 M0 200 H400"/>
+<path d="M80 0 V220 M160 0 V220 M240 0 V220 M320 0 V220"/>
+</g>
+<g stroke="#a4c5a5" fill="#a4c5a5">
+<path d="M40 130 V200 M120 100 V175 M200 65 V140 M280 35 V110 M360 5 V80"/>
+<rect x="30" y="145" width="20" height="35"/>
+<rect x="110" y="115" width="20" height="35"/>
+<rect x="190" y="80" width="20" height="35"/>
+<rect x="270" y="50" width="20" height="35"/>
+<rect x="350" y="20" width="20" height="35"/>
+</g>
+<g stroke="#d4b477" fill="#d4b477">
+<path d="M80 120 V190 M160 90 V160 M240 55 V125 M320 25 V95"/>
+<rect x="70" y="135" width="20" height="30"/>
+<rect x="150" y="105" width="20" height="30"/>
+<rect x="230" y="70" width="20" height="30"/>
+<rect x="310" y="40" width="20" height="30"/>
+</g>
+<text x="390" y="215" text-anchor="end" fill="#a4c5a5" font-size="10">ILLUSTRATIVE MARKET GRAPHIC</text>
+</svg>
+</div>
+</div>
+<div class="ml-features">
+<div class="ml-card"><h4>01 / Predictive AI</h4><p>Market forecasting and risk analytics.</p></div>
+<div class="ml-card"><h4>02 / Financial NLP</h4><p>Intelligent financial sentiment analysis.</p></div>
+<div class="ml-card"><h4>03 / Chart Vision</h4><p>Computer vision for financial charts.</p></div>
+<div class="ml-card"><h4>04 / System Health</h4><p>Data freshness and system monitoring.</p></div>
+</div>
+""", unsafe_allow_html=True)
 st.caption('Research only. Market data may be delayed. Forecasts are uncertain and are not investment advice.')
 page=st.radio('Workspace',['Market Overview','Financial Sentiment','Chart Laboratory','System Health','Methodology'],horizontal=True,label_visibility='collapsed')
 
